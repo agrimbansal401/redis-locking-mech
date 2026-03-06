@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Concurrent Ticket Booking System</title>
+<style>
+body{
+font-family: Arial;
+background:#0f172a;
+color:white;
+padding:40px;
+}
+.container{
+max-width:800px;
+margin:auto;
+}
+h1{
+color:#38bdf8;
+}
+.box{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+margin-top:20px;
+}
+code{
+background:black;
+padding:5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Concurrent Ticket Booking System</h1>
+
+<div class="box">
+<h2>Aim</h2>
+<p>Create a concurrent ticket booking system with seat locking using Redis.</p>
+</div>
+
+<div class="box">
+<h2>Tech Stack</h2>
+<ul>
+<li>Node.js</li>
+<li>Express.js</li>
+<li>Redis (Distributed Lock)</li>
+<li>Artillery (Load Testing)</li>
+</ul>
+</div>
+
+<div class="box">
+<h2>API Endpoint</h2>
+<p>POST request to:</p>
+
+<code>/api/book</code>
+
+<p>Example Response:</p>
+
+<pre>
+{
+ "success": true,
+ "bookingId": 1718369248709,
+ "remaining": 99
+}
+</pre>
+
+</div>
+
+<div class="box">
+<h2>Demo Screenshot</h2>
+<img src="demo.png" width="100%">
+</div>
+
+<div class="box">
+<h2>Live API</h2>
+<p>
+<a href="https://your-render-link.onrender.com/api/book">
+Test API
+</a>
+</p>
+</div>
+
+<div class="box">
+<h2>Viva Questions</h2>
+
+<p><b>1. Why is locking needed?</b><br>
+To prevent race conditions and overbooking.</p>
+
+<p><b>2. What is a distributed lock?</b><br>
+Ensures only one instance accesses shared resource.</p>
+
+<p><b>3. How does Redis help?</b><br>
+Redis atomic operations manage concurrent access.</p>
+
+<p><b>4. Purpose of lock timeout?</b><br>
+Prevents deadlocks if system crashes.</p>
+
+<p><b>5. Recovery from failures?</b><br>
+Using retries and transaction logs.</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
